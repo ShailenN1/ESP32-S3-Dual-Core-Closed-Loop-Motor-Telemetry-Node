@@ -175,6 +175,7 @@ esp32s3-motor-telemetry-node/
 1. **Clone the repository:**
    ```bash
 git clone https://github.com/ShailenN1/ESP32-S3-Dual-Core-Closed-Loop-Motor-Telemetry-Node.git
+
 cd ESP32-S3-Dual-Core-Closed-Loop-Motor-Telemetry-Node
    ```
 2. **Load the ESP-IDF environment** (or open the terminal via **`Ctrl+Shift+P`** → **`ESP-IDF: Open ESP-IDF Terminal`**):
