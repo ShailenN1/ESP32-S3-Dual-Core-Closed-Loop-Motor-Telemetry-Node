@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "author": "Shailen",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "board-esp32-s3-devkitc-1", "id": "esp", "top": 0, "left": 0, "attrs": {} },
+    { "type": "wokwi-ky-040", "id": "enc1", "top": -40, "left": -220, "attrs": {} },
+    { "type": "wokwi-potentiometer", "id": "pot1", "top": 120, "left": -220, "attrs": {} },
+    { "type": "wokwi-pushbutton", "id": "btn_fault", "top": 160, "left": 220, "attrs": { "color": "red", "label": "FAULT" } },
+    { "type": "wokwi-led", "id": "led_fwd", "top": 20, "left": 230, "attrs": { "color": "green", "label": "PWM FWD" } },
+    { "type": "wokwi-led", "id": "led_rev", "top": 80, "left": 230, "attrs": { "color": "red", "label": "PWM REV" } },
+    { "type": "wokwi-resistor", "id": "r1", "top": 40, "left": 170, "attrs": { "value": "220" } },
+    { "type": "wokwi-resistor", "id": "r2", "top": 100, "left": 170, "attrs": { "value": "220" } }
+  ],
+  "connections": [
+    [ "esp:TX", "$serialMonitor:RX", "", [] ],
+    [ "esp:RX", "$serialMonitor:TX", "", [] ],
+
+    [ "enc1:CLK", "esp:7", "blue", [] ],
+    [ "enc1:DT", "esp:8", "cyan", [] ],
+    [ "enc1:VCC", "esp:3V3", "red", [] ],
+    [ "enc1:GND", "esp:GND.1", "black", [] ],
+
+    [ "pot1:SIG", "esp:1", "orange", [] ],
+    [ "pot1:VCC", "esp:3V3", "red", [] ],
+    [ "pot1:GND", "esp:GND.1", "black", [] ],
+
+    [ "btn_fault:1.l", "esp:6", "purple", [] ],
+    [ "btn_fault:2.l", "esp:GND.2", "black", [] ],
+
+    [ "esp:4", "r1:1", "green", [] ],
+    [ "r1:2", "led_fwd:A", "green", [] ],
+    [ "led_fwd:C", "esp:GND.2", "black", [] ],
+
+    [ "esp:5", "r2:1", "red", [] ],
+    [ "r2:2", "led_rev:A", "red", [] ],
+    [ "led_rev:C", "esp:GND.2", "black", [] ]
+  ],
+  "dependencies": {}
+}
