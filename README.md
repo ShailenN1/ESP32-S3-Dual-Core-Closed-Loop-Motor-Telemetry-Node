@@ -246,7 +246,7 @@ ESP32-S3-Dual-Core-Closed-Loop-Motor-Telemetry-Node/
   - **Potentiometer:** Sweep `Target_Vel_cps` from `-600` to `+600` cps and watch `Meas_Vel_cps` follow it, with the green (forward) and red (reverse) LEDs swapping with direction.
   - **Red Fault Button:** Press and hold to confirm `Fault` flips to `1` and `PWM_Pct` drops to `0.0%`, then release and confirm the speed recovers without a spike.
   - **KY-040 Encoder:** Only used when `USE_PLANT_MODEL` is `0`. In the default model mode it does not affect the controller.
-- **Browser Simulation:** *(Optional: paste your Wokwi browser project link here)*
+- **Browser Simulation:** https://wokwi.com/projects/484810156870383617
 
 ---
 
