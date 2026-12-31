@@ -4,6 +4,8 @@ A dual-core DC motor velocity controller and real-time telemetry node built with
 
 Designed, compiled, and simulated in **VS Code** using **Wokwi**. Wokwi has no motor part, so the motor is **modeled in software** (a first-order lag driven by the PWM duty). The PID loop is closed around that model. A build switch selects the real `PCNT` encoder instead, for use with real hardware.
 
+![Wokwi circuit diagram](ESP32-S3%20Dual-Core%20Closed-Loop%20Motor%20Controller%20%26%20Telemetry%20Node.png)
+
 ---
 
 ## Table of Contents
@@ -65,8 +67,6 @@ Formatting and sending `printf()` output over UART can add unpredictable delay t
 ---
 
 ## Hardware & Pin Mapping
-
-![Wokwi circuit diagram](wokwi_diagram.png)
 
 | Component | Wokwi Part | ESP32-S3 Pin | Peripheral / Mode | Purpose |
 | :--- | :--- | :--- | :--- | :--- |
