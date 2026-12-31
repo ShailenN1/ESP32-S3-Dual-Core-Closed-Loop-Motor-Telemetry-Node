@@ -66,7 +66,7 @@ Formatting and sending `printf()` output over UART can add unpredictable delay t
 
 ## Hardware & Pin Mapping
 
-<!-- Add a screenshot of the Wokwi circuit here, e.g. ![Wokwi circuit](wokwi_diagram.png) -->
+![Wokwi circuit diagram](wokwi_diagram.png)
 
 | Component | Wokwi Part | ESP32-S3 Pin | Peripheral / Mode | Purpose |
 | :--- | :--- | :--- | :--- | :--- |
